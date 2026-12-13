@@ -277,7 +277,7 @@ header .header-add{padding:8px 6px!important;font-size:clamp(10px,2.9vw,13px)!im
 header .iconbtn{min-width:32px!important;padding:7px!important}
 @media(max-width:380px){header>img{width:66px!important;height:66px!important;min-width:66px!important;min-height:66px!important;flex-basis:66px!important}}
 
-/* TessOro 1.1.6 — Christmas Edition. Shared header, no layout changes. */
+/* TessOro 1.1.7 — Christmas Edition. Shared header, no layout changes. */
 body>header{overflow:hidden}
 body>header>.christmas-decor{position:absolute!important;inset:0;display:block;pointer-events:none;z-index:-1;overflow:hidden;flex:none!important;width:auto!important}
 .christmas-decor .snowflake{position:absolute;top:-16px;left:var(--x);color:#fff;font-size:var(--s);line-height:1;opacity:.72;text-shadow:0 0 5px #fff8;animation:tessoro-snow var(--t) linear var(--d) infinite}
@@ -288,7 +288,7 @@ body>header>.christmas-decor{position:absolute!important;inset:0;display:block;p
 body>header>button{position:relative;z-index:1}
 @media(prefers-reduced-motion:reduce){.christmas-decor .snowflake,.christmas-lights i{animation:none}.christmas-decor .snowflake{top:var(--y)}}
 
-/* TessOro 1.1.6 — seasonal themes */
+/* TessOro 1.1.7 — seasonal themes */
 body>header>.christmas-decor[hidden]{display:none!important}
 body>header:has(>.christmas-decor[hidden]){overflow:visible}
 .seasonal-emblem{position:absolute;right:12px;bottom:8px;font-size:34px;opacity:.8;line-height:1}
@@ -299,28 +299,28 @@ body>header:has(>.christmas-decor[hidden]){overflow:visible}
 #info .seasonal-settings p,#info .seasonal-settings label{color:#172b45;opacity:1}
 #info #seasonalTheme{width:100%;min-height:46px;background:#fff;color:#172b45;border:1px solid #b5c9dc}
 
-/* TessOro 1.1.6 — Christmas sky and adaptive tree placement. */
+/* TessOro 1.1.7 — Christmas sky and adaptive tree placement. */
 .christmas-flight{position:absolute;top:calc(env(safe-area-inset-top,0px) + 1px);left:0;width:104px;height:20px;animation:tessoro-sleigh 15s linear infinite;will-change:transform}
 .christmas-flight svg{display:block;width:100%;height:100%}
 @keyframes tessoro-sleigh{0%{left:-110px;transform:translateY(0)}65%{left:100%;transform:translateY(0)}100%{left:100%;transform:translateY(0)}}
 .christmas-star{position:absolute;left:var(--star-x);top:calc(env(safe-area-inset-top,0px) + var(--star-y));font-size:8px;line-height:1;color:#ffe9ad;text-shadow:0 0 6px #fff3a0;animation:tessoro-glow 2s ease-in-out var(--star-delay) infinite alternate}
 @media(prefers-reduced-motion:reduce){.christmas-flight{animation:none;left:45%}.christmas-star{animation:none}}
 
-/* TessOro 1.1.6: reserve a real gap for the Christmas tree only. */
+/* TessOro 1.1.7: reserve a real gap for the Christmas tree only. */
 
 
-/* 1.1.6: visible tree in its own header slot; gentle sleigh bob. */
+/* 1.1.7: visible tree in its own header slot; gentle sleigh bob. */
 @keyframes tessoro-sleigh-bob{0%,100%{transform:translateY(0) rotate(0deg)}25%{transform:translateY(-2px) rotate(-2deg)}75%{transform:translateY(3px) rotate(2deg)}}
 .christmas-flight svg{animation:tessoro-sleigh-bob 2.8s ease-in-out infinite}
 @media(prefers-reduced-motion:reduce){.christmas-flight svg{animation:none}}
 
-/* TessOro 1.1.6 — identical header geometry for every theme. Decorations only in overlay. */
+/* TessOro 1.1.7 — identical header geometry for every theme. Decorations only in overlay. */
 body>header>.christmas-decor{pointer-events:none!important;position:absolute!important;inset:0!important;z-index:-1!important;flex:none!important}
 body>header>.christmas-decor .seasonal-emblem{position:absolute!important;left:auto!important;right:9px!important;top:calc(env(safe-area-inset-top,0px) + 1px)!important;bottom:auto!important;width:15px!important;height:21px!important;max-height:21px!important;opacity:1;line-height:20px;font-size:17px;text-align:center;filter:drop-shadow(0 0 3px #ffe4a655)}
 .christmas-flight{width:104px;max-width:28vw;height:18px;top:calc(env(safe-area-inset-top,0px) + 1px)}
 /* Keep the emblem out of the moving sleigh's visible route at the right edge. */
 
-/* TessOro 1.1.6 — seasonal particles behind cards, never over barcodes or controls. */
+/* TessOro 1.1.7 — seasonal particles behind cards, never over barcodes or controls. */
 main{position:relative;isolation:isolate}
 .seasonal-backdrop{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:-1}
 .seasonal-backdrop[hidden],main:has(#home[hidden]):has(#detail[hidden])>.seasonal-backdrop{display:none!important}
@@ -331,3 +331,11 @@ main{position:relative;isolation:isolate}
 .seasonal-backdrop[data-theme="halloween"] span{color:#d28a3a}
 @keyframes tessoro-background-fall{from{top:-24px;transform:translateX(0)}to{top:100%;transform:translateX(var(--drift))}}
 @media(prefers-reduced-motion:reduce){.seasonal-backdrop span{animation:none;top:var(--y)}}
+
+/* TessOro 1.1.7 — seasonal colors without changing header geometry. */
+.seasonal-backdrop[data-theme="winter"] span{color:#fff;opacity:.85;text-shadow:0 0 2px #7198bd,0 0 4px #a4c7e6}
+.seasonal-backdrop[data-theme="spring"] span{color:#d87da1}
+.seasonal-backdrop[data-theme="summer"] span{color:#d69b24}
+.seasonal-backdrop[data-theme="autumn"] span{color:#bd7138}
+.christmas-decor[data-theme="summer"] .seasonal-particle{color:#ffe49b}
+.christmas-decor[data-theme="spring"] .seasonal-particle{color:#ffc7df}
