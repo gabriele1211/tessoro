@@ -277,7 +277,7 @@ header .header-add{padding:8px 6px!important;font-size:clamp(10px,2.9vw,13px)!im
 header .iconbtn{min-width:32px!important;padding:7px!important}
 @media(max-width:380px){header>img{width:66px!important;height:66px!important;min-width:66px!important;min-height:66px!important;flex-basis:66px!important}}
 
-/* TessOro 1.0.9 — Christmas Edition. Shared header, no layout changes. */
+/* TessOro 1.1.0 — Christmas Edition. Shared header, no layout changes. */
 body>header{overflow:hidden}
 body>header>.christmas-decor{position:absolute!important;inset:0;display:block;pointer-events:none;z-index:-1;overflow:hidden;flex:none!important;width:auto!important}
 .christmas-decor .snowflake{position:absolute;top:-16px;left:var(--x);color:#fff;font-size:var(--s);line-height:1;opacity:.72;text-shadow:0 0 5px #fff8;animation:tessoro-snow var(--t) linear var(--d) infinite}
@@ -288,3 +288,14 @@ body>header>.christmas-decor{position:absolute!important;inset:0;display:block;p
 .christmas-decor .christmas-tree{position:absolute;right:12px;bottom:10px;width:40px;height:58px;opacity:.85}
 body>header>button{position:relative;z-index:1}
 @media(prefers-reduced-motion:reduce){.christmas-decor .snowflake,.christmas-lights i{animation:none}.christmas-decor .snowflake{top:var(--y)}}
+
+/* TessOro 1.1.0 — seasonal themes */
+body>header>.christmas-decor[hidden]{display:none!important}
+body>header:has(>.christmas-decor[hidden]){overflow:visible}
+.seasonal-emblem{position:absolute;right:12px;bottom:8px;font-size:34px;opacity:.8;line-height:1}
+.christmas-decor[data-theme="valentine"] .seasonal-particle{color:#ffb1cb;text-shadow:0 0 5px #ff82ad88}
+.christmas-decor[data-theme="newyear"] .seasonal-particle{color:#ffe28a;text-shadow:0 0 6px #ffe28a}
+#info .seasonal-settings{padding:14px 16px;margin:14px 0;border:1px solid #b5c9dc;border-radius:14px;background:#fff;color:#172b45}
+#info .seasonal-settings h3{margin:0 0 6px;color:#172b45}
+#info .seasonal-settings p,#info .seasonal-settings label{color:#172b45;opacity:1}
+#info #seasonalTheme{width:100%;min-height:46px;background:#fff;color:#172b45;border:1px solid #b5c9dc}
