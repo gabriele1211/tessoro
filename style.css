@@ -117,7 +117,7 @@ body.scanner-open{overflow:hidden}
 
 .scan-review{background:#fff;color:#163354;border-radius:16px;padding:18px;margin:12px 0}.scan-review-number{font-size:clamp(1.3rem,5vw,2rem);font-weight:700;letter-spacing:.025em;overflow-wrap:anywhere;margin:12px 0}.scan-review p{color:#38516b}.scan-review .actions{display:flex;gap:10px;flex-wrap:wrap}.scan-review[hidden]{display:none!important}
 
-/* Portatessere virtuale 1.2.11 */
+/* Portatessere virtuale 1.2.21 */
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
 .card.wallet-card{padding:12px;display:flex;align-items:center;gap:14px;border-radius:20px;min-width:0;overflow:hidden;box-shadow:0 7px 22px #00000018}
 .card.wallet-card:before{display:none!important;content:none!important}
@@ -143,13 +143,13 @@ body.scanner-open{overflow:hidden}
 .entry-save button[type=submit]{font-weight:750}
 @media(max-width:380px){.entry-step{gap:10px;padding:12px}.entry-step strong{font-size:15px}}
 
-/* v1.2.16: azioni allineate e proporzionate anche su iPhone piccoli */
+/* v1.2.26: azioni allineate e proporzionate anche su iPhone piccoli */
 .entry-save{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:stretch}
 .entry-save button{min-width:0;padding:12px 7px;text-align:center;font-size:clamp(12px,3.4vw,16px);line-height:1.2;white-space:normal}
 .entry-save button[hidden]{display:none!important}
 .entry-save:not(:has(.retry-inline:not([hidden]))){grid-template-columns:1fr 1fr}
 
-/* v1.2.17: tre pulsanti identici per altezza e tipografia, senza icone */
+/* v1.2.27: tre pulsanti identici per altezza e tipografia, senza icone */
 .entry-save{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}
 .entry-save button{font-size:clamp(11px,3.1vw,15px);font-weight:650;min-height:52px;border-radius:11px;padding:9px 5px;line-height:1.15}
 .entry-save .retry-inline{font-weight:650}
@@ -163,7 +163,7 @@ body.scanner-open{overflow:hidden}
 .scan-verified .scanner-target{border-color:#39d48a!important}
 .scan-verified #scanGuidanceIcon{color:#39d48a}
 
-/* v1.2.19: priorità specifica contro le dimensioni ereditate dal pulsante secondario */
+/* v1.2.29: priorità specifica contro le dimensioni ereditate dal pulsante secondario */
 #editor .entry-save{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important;align-items:stretch!important}
 #editor .entry-save>button{box-sizing:border-box!important;width:100%!important;min-width:0!important;min-height:58px!important;height:100%!important;margin:0!important;padding:10px 4px!important;font-size:clamp(12px,3.6vw,17px)!important;line-height:1.2!important;font-weight:700!important;text-align:center!important;white-space:normal!important;display:flex!important;align-items:center!important;justify-content:center!important;border-radius:12px!important}
 #editor .entry-save>button[hidden]{display:none!important}
@@ -277,7 +277,7 @@ header .header-add{padding:8px 6px!important;font-size:clamp(10px,2.9vw,13px)!im
 header .iconbtn{min-width:32px!important;padding:7px!important}
 @media(max-width:380px){header>img{width:66px!important;height:66px!important;min-width:66px!important;min-height:66px!important;flex-basis:66px!important}}
 
-/* TessOro 1.2.1 — Christmas Edition. Shared header, no layout changes. */
+/* TessOro 1.2.2 — Christmas Edition. Shared header, no layout changes. */
 body>header{overflow:hidden}
 body>header>.christmas-decor{position:absolute!important;inset:0;display:block;pointer-events:none;z-index:-1;overflow:hidden;flex:none!important;width:auto!important}
 .christmas-decor .snowflake{position:absolute;top:-16px;left:var(--x);color:#fff;font-size:var(--s);line-height:1;opacity:.72;text-shadow:0 0 5px #fff8;animation:tessoro-snow var(--t) linear var(--d) infinite}
@@ -288,7 +288,7 @@ body>header>.christmas-decor{position:absolute!important;inset:0;display:block;p
 body>header>button{position:relative;z-index:1}
 @media(prefers-reduced-motion:reduce){.christmas-decor .snowflake,.christmas-lights i{animation:none}.christmas-decor .snowflake{top:var(--y)}}
 
-/* TessOro 1.2.1 — seasonal themes */
+/* TessOro 1.2.2 — seasonal themes */
 body>header>.christmas-decor[hidden]{display:none!important}
 body>header:has(>.christmas-decor[hidden]){overflow:visible}
 .seasonal-emblem{position:absolute;right:12px;bottom:8px;font-size:34px;opacity:.8;line-height:1}
@@ -299,28 +299,28 @@ body>header:has(>.christmas-decor[hidden]){overflow:visible}
 #info .seasonal-settings p,#info .seasonal-settings label{color:#172b45;opacity:1}
 #info #seasonalTheme{width:100%;min-height:46px;background:#fff;color:#172b45;border:1px solid #b5c9dc}
 
-/* TessOro 1.2.1 — Christmas sky and adaptive tree placement. */
+/* TessOro 1.2.2 — Christmas sky and adaptive tree placement. */
 .christmas-flight{position:absolute;top:calc(env(safe-area-inset-top,0px) + 1px);left:0;width:104px;height:20px;animation:tessoro-sleigh 15s linear infinite;will-change:transform}
 .christmas-flight svg{display:block;width:100%;height:100%}
 @keyframes tessoro-sleigh{0%{left:-110px;transform:translateY(0)}65%{left:100%;transform:translateY(0)}100%{left:100%;transform:translateY(0)}}
 .christmas-star{position:absolute;left:var(--star-x);top:calc(env(safe-area-inset-top,0px) + var(--star-y));font-size:8px;line-height:1;color:#ffe9ad;text-shadow:0 0 6px #fff3a0;animation:tessoro-glow 2s ease-in-out var(--star-delay) infinite alternate}
 @media(prefers-reduced-motion:reduce){.christmas-flight{animation:none;left:45%}.christmas-star{animation:none}}
 
-/* TessOro 1.2.1: reserve a real gap for the Christmas tree only. */
+/* TessOro 1.2.2: reserve a real gap for the Christmas tree only. */
 
 
-/* 1.2.1: visible tree in its own header slot; gentle sleigh bob. */
+/* 1.2.2: visible tree in its own header slot; gentle sleigh bob. */
 @keyframes tessoro-sleigh-bob{0%,100%{transform:translateY(0) rotate(0deg)}25%{transform:translateY(-2px) rotate(-2deg)}75%{transform:translateY(3px) rotate(2deg)}}
 .christmas-flight svg{animation:tessoro-sleigh-bob 2.8s ease-in-out infinite}
 @media(prefers-reduced-motion:reduce){.christmas-flight svg{animation:none}}
 
-/* TessOro 1.2.1 — identical header geometry for every theme. Decorations only in overlay. */
+/* TessOro 1.2.2 — identical header geometry for every theme. Decorations only in overlay. */
 body>header>.christmas-decor{pointer-events:none!important;position:absolute!important;inset:0!important;z-index:-1!important;flex:none!important}
 body>header>.christmas-decor .seasonal-emblem{position:absolute!important;left:auto!important;right:9px!important;top:calc(env(safe-area-inset-top,0px) + 1px)!important;bottom:auto!important;width:15px!important;height:21px!important;max-height:21px!important;opacity:1;line-height:20px;font-size:17px;text-align:center;filter:drop-shadow(0 0 3px #ffe4a655)}
 .christmas-flight{width:104px;max-width:28vw;height:18px;top:calc(env(safe-area-inset-top,0px) + 1px)}
 /* Keep the emblem out of the moving sleigh's visible route at the right edge. */
 
-/* TessOro 1.2.1 — seasonal particles behind cards, never over barcodes or controls. */
+/* TessOro 1.2.2 — seasonal particles behind cards, never over barcodes or controls. */
 main{position:relative;isolation:isolate}
 .seasonal-backdrop{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:-1}
 .seasonal-backdrop[hidden],main:has(#home[hidden]):has(#detail[hidden])>.seasonal-backdrop{display:none!important}
@@ -332,7 +332,7 @@ main{position:relative;isolation:isolate}
 @keyframes tessoro-background-fall{from{top:-24px;transform:translateX(0)}to{top:100%;transform:translateX(var(--drift))}}
 @media(prefers-reduced-motion:reduce){.seasonal-backdrop span{animation:none;top:var(--y)}}
 
-/* TessOro 1.2.1 — seasonal colors without changing header geometry. */
+/* TessOro 1.2.2 — seasonal colors without changing header geometry. */
 .seasonal-backdrop[data-theme="winter"] span{color:#fff;opacity:.85;text-shadow:0 0 2px #7198bd,0 0 4px #a4c7e6}
 .seasonal-backdrop[data-theme="spring"] span{color:#d87da1}
 .seasonal-backdrop[data-theme="summer"] span{color:#d69b24}
@@ -340,19 +340,19 @@ main{position:relative;isolation:isolate}
 .christmas-decor[data-theme="summer"] .seasonal-particle{color:#ffe49b}
 .christmas-decor[data-theme="spring"] .seasonal-particle{color:#ffc7df}
 
-/* 1.2.1: readable mimosa and golden holiday particles on light backgrounds. */
+/* 1.2.2: readable mimosa and golden holiday particles on light backgrounds. */
 .seasonal-backdrop[data-theme="women"] span,.seasonal-backdrop[data-theme="immaculate"] span,.seasonal-backdrop[data-theme="epiphany"] span{color:#bd8a21}
 .seasonal-backdrop[data-theme="father"] span{color:#3979b5}
 .seasonal-backdrop[data-theme="mother"] span,.seasonal-backdrop[data-theme="grandparents"] span{color:#c75b83}
 
-/* 1.2.1 — unique Epiphany and Italian national day flyovers. */
+/* 1.2.2 — unique Epiphany and Italian national day flyovers. */
 .special-flight.epiphany{width:100px;height:23px;max-width:28vw}
 .special-flight.liberation,.special-flight.republic{width:150px;max-width:42vw;height:23px;animation:tessoro-tricolore 13s linear infinite}
 .special-flight.liberation svg,.special-flight.republic svg{animation:none}
 @keyframes tessoro-tricolore{0%{left:-160px}75%,100%{left:100%}}
 @media(prefers-reduced-motion:reduce){.special-flight.liberation,.special-flight.republic{animation:none;left:35%}}
 
-/* 1.2.1: distinct seasonal scenes in the existing decorative layer. */
+/* 1.2.2: distinct seasonal scenes in the existing decorative layer. */
 .seasonal-scene{position:absolute;top:calc(env(safe-area-inset-top,0px) + 1px);left:0;display:flex;align-items:center;gap:4px;height:20px;white-space:nowrap;pointer-events:none;animation:seasonal-cross 15s linear infinite}
 .seasonal-scene span{display:inline-block;font-size:17px;line-height:20px;transform-origin:center;animation:seasonal-bob 2s ease-in-out infinite;animation-delay:calc(var(--i)*-.35s)}
 @keyframes seasonal-cross{0%{left:-100px}78%,100%{left:100%}}
@@ -381,3 +381,9 @@ main{position:relative;isolation:isolate}
 .special-flight.epiphany{width:88px;height:29px;max-width:28vw;top:calc(env(safe-area-inset-top,0px) + 1px)}
 .scene-easter span:first-child{animation:seasonal-bob 2s ease-in-out infinite}
 @media(prefers-reduced-motion:reduce){.scene-easter span:first-child{animation:none}}
+
+/* 1.2.2: Santa uses the same visual height as the Befana, preserving header geometry. */
+.christmas-decor[data-theme="christmas"] .christmas-flight{height:29px;width:144px;max-width:40vw}
+@keyframes tessoro-santa-cross{0%{left:-150px}65%,100%{left:100%}}
+.christmas-decor[data-theme="christmas"] .christmas-flight{animation-name:tessoro-santa-cross}
+@media(prefers-reduced-motion:reduce){.christmas-decor[data-theme="christmas"] .christmas-flight{animation:none}}
