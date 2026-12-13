@@ -7,9 +7,7 @@ const decor=document.querySelector('.christmas-decor'), select=document.getEleme
 if(!decor||!select||!status)return;
 const christmas=decor.innerHTML;
 const header=decor.parentElement, guide=document.getElementById('openGuide'), settings=document.getElementById('settings');
-function placeTree(){if(!guide||!settings)return;const h=header.getBoundingClientRect(),a=guide.getBoundingClientRect(),b=settings.getBoundingClientRect();const gap=b.left-a.right;const width=Math.max(0,Math.min(24,gap-2));const tree=decor.querySelector('.christmas-tree');if(!tree)return;
-// If the buttons are close together, place the tree below their gap, clear of the controls.
-if(gap>=16){tree.style.width=width+'px';tree.style.right=(h.right-(a.right+b.left)/2-width/2)+'px';tree.style.bottom='10px'}else{tree.style.width='15px';tree.style.right=(h.right-(a.right+b.left)/2-7.5)+'px';tree.style.bottom='9px';tree.style.height='15px'}}
+function placeTree(){const tree=decor.querySelector('.christmas-tree');if(!tree)return;const h=header.getBoundingClientRect(),a=guide.getBoundingClientRect(),b=settings.getBoundingClientRect();const width=30;tree.style.width=width+'px';tree.style.height='43px';tree.style.right=(h.right-(a.right+b.left)/2-width/2)+'px';tree.style.bottom='10px';}
 if(window.ResizeObserver)new ResizeObserver(placeTree).observe(header);window.addEventListener('resize',placeTree);
 function easter(y){const a=y%19,b=Math.floor(y/100),c=y%100,d=Math.floor(b/4),e=b%4,f=Math.floor((b+8)/25),g=Math.floor((b-f+1)/3),h=(19*a+b-d-g+15)%30,i=Math.floor(c/4),k=c%4,l=(32+2*e+2*i-h-k)%7,m=Math.floor((a+11*h+22*l)/451),n=h+l-7*m+114;return Date.UTC(y,Math.floor(n/31)-1,n%31+1)}
 function calendar(now){const y=now.getFullYear(),m=now.getMonth()+1,d=now.getDate(),day=Date.UTC(y,m-1,d),delta=(day-easter(y))/86400000;if(m===12&&d<=26)return 'christmas';if((m===12&&d>=27)||(m===1&&d<=6))return 'newyear';if(m===2&&d>=7&&d<=14)return 'valentine';if(delta>=-10&&delta<=1)return 'easter';if(m===10&&d>=25)return 'halloween';return 'classic'}
