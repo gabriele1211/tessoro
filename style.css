@@ -276,3 +276,15 @@ header>div h1{font-size:clamp(21px,5.8vw,26px)!important;letter-spacing:-.9px!im
 header .header-add{padding:8px 6px!important;font-size:clamp(10px,2.9vw,13px)!important}
 header .iconbtn{min-width:32px!important;padding:7px!important}
 @media(max-width:380px){header>img{width:66px!important;height:66px!important;min-width:66px!important;min-height:66px!important;flex-basis:66px!important}}
+
+/* TessOro 1.0.9 — Christmas Edition. Shared header, no layout changes. */
+body>header{overflow:hidden}
+body>header>.christmas-decor{position:absolute!important;inset:0;display:block;pointer-events:none;z-index:-1;overflow:hidden;flex:none!important;width:auto!important}
+.christmas-decor .snowflake{position:absolute;top:-16px;left:var(--x);color:#fff;font-size:var(--s);line-height:1;opacity:.72;text-shadow:0 0 5px #fff8;animation:tessoro-snow var(--t) linear var(--d) infinite}
+@keyframes tessoro-snow{0%{transform:translate(0,-10px)}100%{transform:translate(15px,150px)}}
+.christmas-decor .christmas-lights{position:absolute;bottom:1px;left:0;right:0;height:9px;display:flex;justify-content:space-around;align-items:flex-start;border-top:1px solid #d5bd7b80}
+.christmas-lights i{display:block;width:5px;height:7px;border-radius:50%;background:var(--c);box-shadow:0 0 6px 1px var(--c);animation:tessoro-glow 2.8s ease-in-out infinite alternate;animation-delay:var(--d)}
+@keyframes tessoro-glow{from{opacity:.55}to{opacity:1}}
+.christmas-decor .christmas-tree{position:absolute;right:12px;bottom:10px;width:40px;height:58px;opacity:.85}
+body>header>button{position:relative;z-index:1}
+@media(prefers-reduced-motion:reduce){.christmas-decor .snowflake,.christmas-lights i{animation:none}.christmas-decor .snowflake{top:var(--y)}}
